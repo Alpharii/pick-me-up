@@ -1,0 +1,1 @@
+Game yang terinspirasi dari Manhwa "Pick Me Up!" (Pick Me Up! Infinite Gacha)
